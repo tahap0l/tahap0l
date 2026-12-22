@@ -1,12 +1,14 @@
-![Esat Taha Polat](https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:9333EA,100:EC4899&height=180&section=header&text=Esat%20Taha%20Polat&fontSize=38&fontColor=ffffff&animation=fadeIn)
+![tahap0l](https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:9333EA,100:EC4899&height=180&section=header&text=tahap0l&fontSize=38&fontColor=ffffff&animation=fadeIn)
 
-![Masaüstü ve web geliştiricisi • Yapay zeka • Güvenlik • Eğitim](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=BD7BFF&width=600&lines=Masa%C3%BCst%C3%BC+ve+web+geli%C5%9Ftiricisi;Yapay+zeka+%E2%80%A2+g%C3%BCvenlik+%E2%80%A2+e%C4%9Fitim)
+![Yapay zeka ve web geliştiricisi](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=BD7BFF&width=600&lines=Yapay+zeka+ve+web+geli%C5%9Ftiricisi)
 
-# Merhaba, ben Esat Taha Polat 👋
+# Merhaba, ben tahap0l 👋
 
-Masaüstü ve web geliştiricisi. Yapay zekâ, güvenlik ve eğitim için araçlar geliştiriyorum.
+Yapay zeka ve web geliştiricisi.
 
 Portföy: https://tahap0l.github.io
+
+## [Instagram: @tahap0l](https://www.instagram.com/tahap0l/)
 
 ---
 
